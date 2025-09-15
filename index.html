@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+    <title>jogeliang</title>
+  </head>
+  <body>
+    <div class="navbar">
+      <p class="titr">TO DO LIST</p>
+      <div class="buttons">
+        <button class="add">+</button>
+        <button class="add delete"></button>
+      </div>
+    </div>
+    <div class="container">
+      <div style="grid-row: 1/2; grid-column: 1/2" class="div worksnav">
+        works
+      </div>
+      <div style="grid-row: 1/2; grid-column: 2/3" class="div todonav">
+        to do
+      </div>
+      <div style="grid-row: 1/2; grid-column: 3/4" class="div complatenav">
+        complate
+      </div>
+      <div style="grid-row: 2/11; grid-column: 1/2" class="div worksdiv"></div>
+      <div style="grid-row: 2/11; grid-column: 2/3" class="div tododiv"></div>
+      <div
+        style="grid-row: 2/11; grid-column: 3/4"
+        class="div complatediv"
+      ></div>
+    </div>
+
+    <div class="modal hidden">
+      <div class="modalnav">
+        <p class="modaltitr">enter:</p>
+        <button class="cancel">+</button>
+      </div>
+      <input type="text" />
+      <button class="done">add</button>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
